@@ -37,4 +37,6 @@ No ambiente OSgeo4W instale os seguintes pacotes:
 No qgis ir em complementos  e instale a partir de um zip a versão do plug in mais atualizada
 
 ### 2.2 Apresentação da tela
-Após a instalação do plug-in, você o encontrará na barra de ferramentas, onde seu ícone é semelhante ao de um computador. Se você não visualizar o ícone, pode ser necessário habilitar o plug-in. Para fazer isso, vá até a seção de complementos, selecione "Gerenciar e instalar complementos", vá para a guia "Instalados" e ative o plug-in chamado **Gerar Apresentação**.
+Após a instalação do plug-in, você o encontrará na barra de ferramentas, onde seu ícone é semelhante ao de um computador. Se você não visualizar o ícone, pode ser necessário habilitar o plug-in. Para fazer isso, vá até a seção de complementos, selecione "Gerenciar e instalar complementos", vá para a guia "Instalados" e ative o plug-in chamado **Edição de Análise**.
+
+![habilitar](https://github.com/SouzaVI/EDITPDF/assets/98165012/bc209f62-1bb1-44d2-9293-5894d6857813)
