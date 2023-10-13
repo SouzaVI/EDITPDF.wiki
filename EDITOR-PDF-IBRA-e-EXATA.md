@@ -70,4 +70,18 @@ Devido ao tamanho do vídeo, o tutorial foi hospedado no google drive:
 
 [Uso do Plug in Editor de PDF](https://drive.google.com/open?id=1qbhfdyfQgZ90kD2Hi_QLZqdinn6P0L0p&usp=drive_fs)
 
+## 4. INFORMAÇÕES IMPORTANTE
+
+A função é altamente adaptável, permitindo que você gere um laudo em formato PDF de forma parcial, sem a necessidade de ativar as opções da caixa de seleção. Nesse caso, basta ter o arquivo Excel preparado de acordo com suas necessidades, respeitando todos os requisitos dos nomes de colunas de cada laboratório.
+
+Este plugin possui uma versão disponível no formato de um Jupyter notebook. Isso significa que, além da funcionalidade padrão, você tem a opção de usar o plugin diretamente em um ambiente Jupyter notebook, o que pode ser especialmente útil para aqueles que estão familiarizados com o ecossistema Python e desejam incorporar essa funcionalidade em seus fluxos de trabalho de análise de dados. Essa versão no Jupyter notebook permite uma integração mais flexível e personalizada, oferecendo um conjunto de ferramentas e recursos que podem ser adaptados às suas necessidades específicas. Isso adiciona uma camada adicional de versatilidade ao plugin, tornando-o uma opção atraente para uma variedade de usuários e cenários de uso.
+
+
+Este plugin possui uma versão disponível no formato de um Jupyter notebook de forma separado para cada laboratório. Isso significa que, além da funcionalidade padrão, você tem a opção de usar o plugin diretamente em um ambiente Jupyter notebook, o que pode ser especialmente útil para aqueles que estão familiarizados com o ecossistema Python e desejam incorporar essa funcionalidade em seus fluxos de trabalho. Essa versão no Jupyter notebook permite uma integração mais flexível e personalizada, oferecendo um conjunto de ferramentas e recursos que podem ser adaptados às suas necessidades específicas. Isso adiciona uma camada adicional de versatilidade ao plugin, tornando-o uma opção atraente para uma variedade de usuários e cenários de uso.
+
+## 5. BUG (PROBLEMA NÃO SOLUCIONADO)
+
+### 5.1 Erro de índice fora do comprimento (IndexError) 
+
+Se você precisar criar um laudo Exato com apenas 2 páginas (que incluam 8 amostras e a contracapa), será necessário criar dados fictícios para totalizar 9 amostras. Após a geração do laudo PDF editado, você poderá remover esses dados fictícios.
 
