@@ -40,3 +40,20 @@ No qgis ir em complementos  e instale a partir de um zip a versão do plug in ma
 Após a instalação do plug-in, você o encontrará na barra de ferramentas, onde seu ícone é semelhante ao de um computador. Se você não visualizar o ícone, pode ser necessário habilitar o plug-in. Para fazer isso, vá até a seção de complementos, selecione "Gerenciar e instalar complementos", vá para a guia "Instalados" e ative o plug-in chamado **Edição de Análise**.
 
 ![habilitar](https://github.com/SouzaVI/EDITPDF/assets/98165012/bc209f62-1bb1-44d2-9293-5894d6857813)
+
+
+> **1. Importe o contorno da fazenda, que deve estar previamente carregado no software QGIS.**
+
+> **2. Selecione o modelo em PDF que servirá como base para criar o novo laudo editado. O modelo está localizado na pasta de aplicativos.**
+
+> **3. Importe os pontos da fazenda, os quais também devem estar previamente carregados no QGIS.**
+
+> **4. Importe o arquivo Excel do laudo, que é gerado a partir da conversão do PDF.**
+
+> **5. Utilize a caixa de seleção para configurar o seu laudo de acordo com suas preferências.**
+
+> **6. Se optar pela análise parcial, escolha a quantidade de amostras que deseja incluir no laudo.**
+
+> **7. Exporte o laudo editado para download.**
+
+
