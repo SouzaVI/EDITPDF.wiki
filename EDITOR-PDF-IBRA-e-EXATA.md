@@ -64,4 +64,10 @@ Após a instalação do plug-in, você o encontrará na barra de ferramentas, on
 
 https://github.com/SouzaVI/EDITPDF/assets/98165012/e834e614-4d56-4c7d-8f67-02bd4415be68
 
+### 3.2 Uso do Plug in
+
+Devido ao tamanho do vídeo, o tutorial foi hospedado no google drive:
+
+[Uso do Plug in Editor de PDF](https://drive.google.com/open?id=1qbhfdyfQgZ90kD2Hi_QLZqdinn6P0L0p&usp=drive_fs)
+
 
