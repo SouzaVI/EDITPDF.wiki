@@ -58,4 +58,10 @@ Após a instalação do plug-in, você o encontrará na barra de ferramentas, on
 
 ![tela_plugin](https://github.com/SouzaVI/EDITPDF/assets/98165012/2adf8582-47ed-4a4c-92dd-699d3192dedf)
 
+## 3. PROCEDEMENTO  EM VIDEO DE INSTALAÇÃO DE REQUISITOS E USO DO PLUG IN
+
+### 3.1 Pré - Requisitos
+
+https://github.com/SouzaVI/EDITPDF/assets/98165012/e834e614-4d56-4c7d-8f67-02bd4415be68
+
 
