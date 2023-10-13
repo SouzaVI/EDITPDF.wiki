@@ -56,4 +56,6 @@ Após a instalação do plug-in, você o encontrará na barra de ferramentas, on
 
 > **7. Exporte o laudo editado para download.**
 
+![tela_plugin](https://github.com/SouzaVI/EDITPDF/assets/98165012/2adf8582-47ed-4a4c-92dd-699d3192dedf)
+
 
